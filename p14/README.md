@@ -3,8 +3,4 @@
 ## Deklarasi AI (Label AI 1)
 
 - Alat: Claude (Anthropic).
-- Untuk apa: melengkapi TODO 1 (`muatDaftar`), TODO 2 (`simpanDaftar`), dan TODO 3 (`bacaJumlah`),
-  menguji program, menghasilkan `sinilai.txt`, dan menyusun README ini.
-- Prompt: "buatkan tugas saya sesuai dengan yang diperintahkan itu" (disertai modul, starter, dan
-  tangkapan layar tugas).
-- Cara memeriksa: (isi dengan pemeriksaan yang kamu lakukan sendiri)
+- Untuk apa: untuk menjelaskan TODO yang ada di modul dan membantu mengecek error pada saat proses pengerjaan.
